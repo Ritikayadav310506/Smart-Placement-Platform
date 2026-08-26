@@ -3,18 +3,22 @@ const cors = require("cors");
 require("dotenv").config();
 
 const pool = require("./config/db");
+const authRoutes = require("./routes/authroutes");
 
 const app = express();
 
 app.use(cors());
 app.use(express.json());
 
-const PORT = process.env.PORT || 5000;
+// Authentication routes
+app.use("/api/auth", authRoutes);
 
+// Home route
 app.get("/", (req, res) => {
     res.send("Smart Placement Platform API is running!");
 });
 
+// Database test route
 app.get("/api/test-db", async (req, res) => {
     try {
         const [rows] = await pool.query("SELECT 1 AS result");
@@ -24,17 +28,21 @@ app.get("/api/test-db", async (req, res) => {
             message: "Database connected successfully!",
             data: rows
         });
-
-    } catch (error) {
-        console.error(error);
+    } 
+    catch (error) {
+        console.error("Database connection error:", error);
 
         res.status(500).json({
             success: false,
-            message: "Database connection failed"
+            message: "Database connection failed!",
+            error: error.message
         });
     }
 });
 
+// Start server
+const PORT = process.env.PORT || 5000;
+
 app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${PORT}`);
+    console.log(`Smart Placement Platform API is running on port ${PORT}`);
 });
