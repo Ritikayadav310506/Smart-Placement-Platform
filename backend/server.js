@@ -1,11 +1,16 @@
 const express = require("express");
 const cors = require("cors");
-require("dotenv").config();
+const path = require("path");
+
+require("dotenv").config({
+    path: path.join(__dirname, ".env")
+});
 
 const pool = require("./config/db");
 const authRoutes = require("./routes/authroutes");
 
 const app = express();
+
 
 app.use(cors());
 app.use(express.json());
@@ -20,6 +25,11 @@ app.get("/", (req, res) => {
 
 // Database test route
 app.get("/api/test-db", async (req, res) => {
+    console.log("API DB CHECK:");
+    console.log("USER:", process.env.DB_USER);
+    console.log("PASSWORD:", process.env.DB_PASSWORD ? "LOADED" : "NOT LOADED");
+    console.log("DATABASE:", process.env.DB_NAME);
+
     try {
         const [rows] = await pool.query("SELECT 1 AS result");
 

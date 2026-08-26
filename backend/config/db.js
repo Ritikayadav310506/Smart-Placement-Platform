@@ -1,4 +1,5 @@
 const mysql = require("mysql2/promise");
+require("dotenv").config();
 
 console.log("DB CONFIG CHECK:");
 console.log("HOST:", process.env.DB_HOST);
@@ -14,5 +15,15 @@ const pool = mysql.createPool({
     database: process.env.DB_NAME,
     port: Number(process.env.DB_PORT) || 3306
 });
+
+// Test database connection
+pool.getConnection()
+    .then(connection => {
+        console.log("MySQL database connected successfully!");
+        connection.release();
+    })
+    .catch(error => {
+        console.error("MySQL database connection failed:", error.message);
+    });
 
 module.exports = pool;
