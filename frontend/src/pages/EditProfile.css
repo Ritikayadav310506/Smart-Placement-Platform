@@ -1,0 +1,246 @@
+/* ========================================
+   EDIT PROFILE PAGE
+======================================== */
+
+.edit-profile-page {
+    min-height: 100vh;
+    background: #f5f7fb;
+    display: flex;
+    justify-content: center;
+    padding: 45px 20px;
+    box-sizing: border-box;
+}
+
+.edit-profile-card {
+    width: 100%;
+    max-width: 850px;
+    background: white;
+    border-radius: 20px;
+    padding: 35px 40px;
+    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.08);
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.edit-profile-header {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 25px;
+}
+
+.edit-profile-header h1 {
+    margin: 20px 0 7px;
+    font-size: 30px;
+    color: #111827;
+}
+
+.edit-profile-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.back-btn {
+    border: none;
+    background: transparent;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+}
+
+.back-btn:hover {
+    color: #1d4ed8;
+}
+
+
+/* ========================================
+   FORM
+======================================== */
+
+.edit-profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #dbe1ea;
+    border-radius: 10px;
+    background: #fff;
+    color: #111827;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-group input::placeholder {
+    color: #9ca3af;
+}
+
+.form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* ========================================
+   TWO COLUMN ROW
+======================================== */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* ========================================
+   MESSAGES
+======================================== */
+
+.success-message {
+    padding: 13px 15px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.error-message {
+    padding: 13px 15px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #dc2626;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   ACTION BUTTONS
+======================================== */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 10px;
+    padding-top: 25px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.cancel-btn,
+.save-btn {
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.cancel-btn {
+    background: white;
+    color: #475569;
+    border: 1px solid #dbe1ea;
+}
+
+.cancel-btn:hover {
+    background: #f8fafc;
+}
+
+.save-btn {
+    background: #2563eb;
+    color: white;
+    border: 1px solid #2563eb;
+}
+
+.save-btn:hover {
+    background: #1d4ed8;
+}
+
+.save-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   LOADING
+======================================== */
+
+.edit-profile-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fb;
+}
+
+.edit-profile-loading h2 {
+    margin: 0;
+    color: #111827;
+}
+
+.edit-profile-loading p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 650px) {
+
+    .edit-profile-page {
+        padding: 20px 12px;
+    }
+
+    .edit-profile-card {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .edit-profile-header h1 {
+        font-size: 25px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .cancel-btn,
+    .save-btn {
+        width: 100%;
+    }
+}

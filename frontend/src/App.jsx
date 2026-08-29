@@ -5,33 +5,125 @@ import Footer from "./components/Footer";
 
 import Home from "./pages/Home";
 import Register from "./pages/Register";
+import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard";
+import Jobs from "./pages/Jobs";
+import EditProfile from "./pages/EditProfile";
+import JobDetails from "./pages/JobDetails";
 
 function App() {
     return (
         <BrowserRouter>
 
-            <Navbar />
-
             <Routes>
+
+                {/* ========================================
+                    HOME
+                ======================================== */}
 
                 <Route
                     path="/"
-                    element={<Home />}
+                    element={
+                        <>
+                            <Navbar />
+                            <Home />
+                            <Footer />
+                        </>
+                    }
                 />
+
+
+                {/* ========================================
+                    LOGIN
+                ======================================== */}
 
                 <Route
                     path="/login"
-                    element={<h1>Login Page</h1>}
+                    element={
+                        <>
+                            <Navbar />
+                            <Login />
+                            <Footer />
+                        </>
+                    }
                 />
+
+
+                {/* ========================================
+                    REGISTER
+                ======================================== */}
 
                 <Route
                     path="/register"
-                    element={<Register />}
+                    element={
+                        <>
+                            <Navbar />
+                            <Register />
+                            <Footer />
+                        </>
+                    }
+                />
+
+
+                {/* ========================================
+                    JOBS
+                ======================================== */}
+
+                <Route
+                    path="/jobs"
+                    element={
+                        <>
+                            <Navbar />
+                            <Jobs />
+                            <Footer />
+                        </>
+                    }
+                />
+
+
+                {/* ========================================
+                    JOB DETAILS
+                ======================================== */}
+
+                <Route
+                    path="/jobs/:id"
+                    element={
+                        <>
+                            <Navbar />
+                            <JobDetails />
+                            <Footer />
+                        </>
+                    }
+                />
+
+
+                {/* ========================================
+                    DASHBOARD
+                    No Navbar / Footer
+                ======================================== */}
+
+                <Route
+                    path="/dashboard"
+                    element={<Dashboard />}
+                />
+
+
+                {/* ========================================
+                    EDIT PROFILE
+                ======================================== */}
+
+                <Route
+                    path="/edit-profile"
+                    element={
+                        <>
+                            <Navbar />
+                            <EditProfile />
+                            <Footer />
+                        </>
+                    }
                 />
 
             </Routes>
-
-            <Footer />
 
         </BrowserRouter>
     );
