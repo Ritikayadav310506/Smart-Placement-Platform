@@ -265,7 +265,7 @@ http://localhost:5173
 * Role-based dashboards
 * Deployment using cloud services
 
-## 📸 Screenshots
+## 📸 Screenshot
 
 
 
