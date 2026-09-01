@@ -12,8 +12,14 @@ const studentRoutes = require("./routes/studentRoutes");
 const jobRoutes = require("./routes/jobRoutes");
 const applicationRoutes = require("./routes/applicationRoutes");
 const skillRoutes = require("./routes/skillRoutes");
+const adminRoutes = require("./routes/adminRoutes");
+const companyRoutes = require("./routes/companyRoutes");
+const adminStudentRoutes = require("./routes/adminStudentRoutes");
+const recruiterRoutes = require("./routes/recruiterRoutes");
 console.log("STUDENT ROUTES LOADED");
 console.log("SKILL ROUTES LOADED");
+console.log("ADMIN ROUTES LOADED");
+console.log("ADMIN STUDENT ROUTES LOADED");
 
 const app = express();
 
@@ -25,8 +31,12 @@ app.use(express.json());
 app.use("/api/auth", authRoutes);
 app.use("/api/student", studentRoutes);
 app.use("/api/jobs", jobRoutes);
+app.use("/api/admin", adminRoutes);
 app.use("/api/applications", applicationRoutes);
 app.use("/api/skills", skillRoutes);
+app.use("/api/companies", companyRoutes);
+app.use("/api/admin/students", adminStudentRoutes);
+app.use("/api/recruiter", recruiterRoutes);
 
 // Home route
 app.get("/", (req, res) => {

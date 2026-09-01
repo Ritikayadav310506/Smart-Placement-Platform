@@ -11,22 +11,24 @@ const router = express.Router();
 
 
 // ========================================
-// GET MY APPLICATIONS
+// APPLY FOR JOB
 // ========================================
-router.get(
-    "/my",
-    authMiddleware,
-    getMyApplications
-);
 
-
-// ========================================
-// APPLY FOR A JOB
-// ========================================
 router.post(
     "/apply/:jobId",
     authMiddleware,
     applyForJob
+);
+
+
+// ========================================
+// GET MY APPLICATIONS
+// ========================================
+
+router.get(
+    "/my",
+    authMiddleware,
+    getMyApplications
 );
 
 

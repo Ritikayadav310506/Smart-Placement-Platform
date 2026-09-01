@@ -1,8 +1,9 @@
 const pool = require("../config/db");
 
 // ========================================
-// GET STUDENT SKILLS
+// GET SKILLS BY STUDENT
 // ========================================
+
 const getSkillsByStudent = async (studentId) => {
     const [rows] = await pool.execute(
         `SELECT
@@ -11,7 +12,7 @@ const getSkillsByStudent = async (studentId) => {
             skill_name
          FROM student_skills
          WHERE student_id = ?
-         ORDER BY skill_name ASC`,
+         ORDER BY skill_id DESC`,
         [studentId]
     );
 
@@ -20,8 +21,9 @@ const getSkillsByStudent = async (studentId) => {
 
 
 // ========================================
-// ADD STUDENT SKILL
+// ADD SKILL
 // ========================================
+
 const addSkill = async (studentId, skillName) => {
     const [result] = await pool.execute(
         `INSERT INTO student_skills
@@ -35,8 +37,9 @@ const addSkill = async (studentId, skillName) => {
 
 
 // ========================================
-// DELETE STUDENT SKILL
+// DELETE SKILL
 // ========================================
+
 const deleteSkill = async (studentId, skillId) => {
     const [result] = await pool.execute(
         `DELETE FROM student_skills
@@ -48,6 +51,10 @@ const deleteSkill = async (studentId, skillId) => {
     return result.affectedRows;
 };
 
+
+// ========================================
+// EXPORT
+// ========================================
 
 module.exports = {
     getSkillsByStudent,

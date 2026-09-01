@@ -267,7 +267,32 @@ http://localhost:5173
 
 ## 📸 Screenshots
 
-Screenshots of the application can be added here as the project UI is finalized.
+
+
+## 🏠 Home Page
+
+![Home Page](\screenshot\home.png)
+
+## 🔐 Login Page
+
+![Login Page](screenshot\login page.png)
+
+## 👨‍🎓 Student Dashboard
+
+![Student Dashboard](screenshot\student dashboard.png)
+
+## 💼 Jobs
+
+![Jobs Page](screenshot\student dashboard.png)
+
+
+## 🏢 Recruiter Dashboard
+
+![Recruiter Dashboard](screenshot\recruiter dashboard.png)
+
+## 🛠️ Admin Dashboard
+
+![Admin Dashboard](screenshot\admin dashboard.png)
 
 ## 👩‍💻 Author
 
