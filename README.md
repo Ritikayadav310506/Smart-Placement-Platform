@@ -265,34 +265,28 @@ http://localhost:5173
 * Role-based dashboards
 * Deployment using cloud services
 
-## 📸 Screenshot
-
-
+# 📸 Screenshots
 
 ## 🏠 Home Page
 
-![Home Page](\screenshot\home.png)
+![Home Page](screenshot\home.png)
 
 ## 🔐 Login Page
 
-![Login Page](screenshot\login page.png)
+![Login Page](screenshot\loginpage.png)
 
 ## 👨‍🎓 Student Dashboard
 
-![Student Dashboard](screenshot\student dashboard.png)
-
-## 💼 Jobs
-
-![Jobs Page](screenshot\student dashboard.png)
+![Student Dashboard](screenshot\student_dashboard.png)
 
 
 ## 🏢 Recruiter Dashboard
 
-![Recruiter Dashboard](screenshot\recruiter dashboard.png)
+![Recruiter Dashboard](screenshot\recruiter_dashboard.png)
 
 ## 🛠️ Admin Dashboard
 
-![Admin Dashboard](screenshot\admin dashboard.png)
+![Admin Dashboard](screenshot\admin_dashboard.png)
 
 ## 👩‍💻 Author
 
