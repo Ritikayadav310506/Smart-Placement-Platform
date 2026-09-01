@@ -269,24 +269,24 @@ http://localhost:5173
 
 ## 🏠 Home Page
 
-![Home Page](screenshot\home.png)
+![Home Page](screenshot/home.png)
 
 ## 🔐 Login Page
 
-![Login Page](screenshot\loginpage.png)
+![Login Page](screenshot/loginpage.png)
 
 ## 👨‍🎓 Student Dashboard
 
-![Student Dashboard](screenshot\student_dashboard.png)
+![Student Dashboard](screenshot/student_dashboard.png)
 
 
 ## 🏢 Recruiter Dashboard
 
-![Recruiter Dashboard](screenshot\recruiter_dashboard.png)
+![Recruiter Dashboard](screenshot/recruiter_dashboard.png)
 
 ## 🛠️ Admin Dashboard
 
-![Admin Dashboard](screenshot\admin_dashboard.png)
+![Admin Dashboard](screenshot/admin_dashboard.png)
 
 ## 👩‍💻 Author
 
