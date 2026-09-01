@@ -1,0 +1,335 @@
+.recruiter-dashboard {
+    min-height: 100vh;
+    padding: 45px 30px;
+    background: #f8fafc;
+}
+
+.recruiter-header {
+    max-width: 1200px;
+    margin: 0 auto 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.recruiter-label {
+    color: #4f46e5;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.recruiter-header h1 {
+    margin: 8px 0;
+    font-size: 36px;
+    color: #111827;
+}
+
+.recruiter-header p {
+    margin: 0;
+    color: #6b7280;
+}
+
+.recruiter-header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.recruiter-home-btn,
+.recruiter-logout-btn {
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.recruiter-home-btn {
+    border: 1px solid #d1d5db;
+    background: white;
+    color: #374151;
+}
+
+.recruiter-logout-btn {
+    border: none;
+    background: #ef4444;
+    color: white;
+}
+
+.recruiter-welcome,
+.recruiter-stats,
+.recruiter-management,
+.recruiter-jobs {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+.recruiter-welcome {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.recruiter-welcome span {
+    color: #6366f1;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.recruiter-welcome h2 {
+    margin: 8px 0;
+    color: #111827;
+}
+
+.recruiter-welcome p {
+    color: #6b7280;
+    margin-bottom: 0;
+}
+
+.recruiter-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.recruiter-stat-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.recruiter-stat-icon {
+    font-size: 30px;
+}
+
+.recruiter-stat-card p {
+    margin: 0 0 5px;
+    color: #6b7280;
+}
+
+.recruiter-stat-card h2 {
+    margin: 0;
+    color: #111827;
+    font-size: 28px;
+}
+
+.recruiter-management {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.recruiter-management > h2 {
+    margin-top: 0;
+    color: #111827;
+}
+
+.recruiter-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.recruiter-action-card {
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.recruiter-action-card:hover {
+    border-color: #6366f1;
+    transform: translateY(-2px);
+}
+
+.recruiter-action-card > span {
+    font-size: 28px;
+}
+
+.recruiter-action-card h3 {
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.recruiter-action-card p {
+    margin: 0;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.recruiter-jobs {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.recruiter-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.recruiter-section-header h2 {
+    margin: 0 0 5px;
+    color: #111827;
+}
+
+.recruiter-section-header p {
+    margin: 0;
+    color: #6b7280;
+}
+
+.create-recruiter-job-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.no-recruiter-jobs {
+    text-align: center;
+    padding: 45px 20px;
+    border: 1px dashed #d1d5db;
+    border-radius: 10px;
+}
+
+.no-recruiter-jobs > div {
+    font-size: 40px;
+}
+
+.no-recruiter-jobs h3 {
+    color: #111827;
+    margin: 10px 0;
+}
+
+.no-recruiter-jobs p {
+    color: #6b7280;
+}
+
+.no-recruiter-jobs button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.recruiter-job-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.recruiter-job-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.recruiter-job-card h3 {
+    margin: 0 0 7px;
+    color: #111827;
+}
+
+.recruiter-job-card p {
+    margin: 0 0 8px;
+    color: #6b7280;
+}
+
+.recruiter-job-card span {
+    font-size: 12px;
+    background: #eef2ff;
+    color: #3730a3;
+    padding: 5px 9px;
+    border-radius: 5px;
+}
+
+.recruiter-job-card button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 7px;
+    background: #e0e7ff;
+    color: #3730a3;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.recruiter-error {
+    max-width: 1200px;
+    margin: 0 auto 20px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.recruiter-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.recruiter-loading h2 {
+    color: #111827;
+}
+
+.recruiter-loading p {
+    color: #6b7280;
+}
+
+@media (max-width: 768px) {
+
+    .recruiter-dashboard {
+        padding: 30px 15px;
+    }
+
+    .recruiter-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .recruiter-header h1 {
+        font-size: 28px;
+    }
+
+    .recruiter-stats,
+    .recruiter-action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recruiter-section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .recruiter-job-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}

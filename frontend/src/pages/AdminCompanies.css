@@ -1,0 +1,248 @@
+.admin-companies-page {
+    min-height: 100vh;
+    padding: 50px 30px;
+    background: #f8fafc;
+}
+
+.admin-companies-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.admin-companies-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.admin-companies-header span {
+    font-size: 13px;
+    font-weight: 700;
+    color: #6366f1;
+    letter-spacing: 1.5px;
+}
+
+.admin-companies-header h1 {
+    margin: 8px 0;
+    font-size: 36px;
+    color: #111827;
+}
+
+.admin-companies-header p {
+    margin: 0;
+    color: #6b7280;
+}
+
+.back-dashboard-btn {
+    padding: 12px 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.company-form-card,
+.company-list-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: #111827;
+}
+
+.section-heading span {
+    color: #6b7280;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #6366f1;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.company-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.create-company-btn,
+.cancel-company-btn,
+.delete-company-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 11px 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.create-company-btn {
+    background: #4f46e5;
+    color: white;
+}
+
+.create-company-btn:hover {
+    background: #4338ca;
+}
+
+.create-company-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.cancel-company-btn {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.delete-company-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.delete-company-btn:hover {
+    background: #fecaca;
+}
+
+.admin-success {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #dcfce7;
+    color: #166534;
+}
+
+.admin-error {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.companies-table-wrapper {
+    overflow-x: auto;
+}
+
+.companies-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.companies-table th,
+.companies-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.companies-table th {
+    background: #f9fafb;
+    color: #374151;
+    font-size: 13px;
+}
+
+.companies-table td {
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.companies-table td strong {
+    color: #111827;
+}
+
+.companies-table a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.no-companies {
+    text-align: center;
+    padding: 50px 20px;
+    color: #6b7280;
+}
+
+.admin-companies-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+
+    .admin-companies-page {
+        padding: 30px 15px;
+    }
+
+    .admin-companies-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-companies-header h1 {
+        font-size: 28px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .company-form-card,
+    .company-list-card {
+        padding: 20px;
+    }
+}

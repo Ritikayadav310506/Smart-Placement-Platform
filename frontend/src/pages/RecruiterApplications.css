@@ -1,0 +1,563 @@
+/* ========================================
+   PAGE
+======================================== */
+
+.recruiter-applications-page {
+    min-height: 100vh;
+    padding: 40px 7%;
+    background: #f5f7fb;
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.recruiter-applications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.applications-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.recruiter-applications-header h1 {
+    margin: 0;
+    font-size: 36px;
+    color: #172033;
+}
+
+.recruiter-applications-header p {
+    margin-top: 8px;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   HEADER ACTIONS
+======================================== */
+
+.applications-header-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.applications-dashboard-btn,
+.applications-jobs-btn {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.applications-dashboard-btn {
+    background: #e8eefc;
+    color: #2563eb;
+}
+
+.applications-jobs-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.applications-dashboard-btn:hover,
+.applications-jobs-btn:hover {
+    opacity: 0.9;
+}
+
+
+/* ========================================
+   ERROR
+======================================== */
+
+.recruiter-applications-error {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+    color: #be123c;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   SUMMARY
+======================================== */
+
+.applications-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.applications-summary-card {
+    background: white;
+    border-radius: 14px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.applications-summary-card > span {
+    font-size: 28px;
+}
+
+.applications-summary-card p {
+    margin: 0 0 5px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.applications-summary-card h2 {
+    margin: 0;
+    color: #172033;
+    font-size: 27px;
+}
+
+
+/* ========================================
+   LIST SECTION
+======================================== */
+
+.applications-list-section {
+    background: transparent;
+}
+
+.applications-list-heading {
+    margin-bottom: 20px;
+}
+
+.applications-list-heading h2 {
+    margin: 0;
+    color: #172033;
+    font-size: 25px;
+}
+
+.applications-list-heading p {
+    margin: 6px 0 0;
+    color: #6b7280;
+}
+
+
+/* ========================================
+   APPLICATION CARDS
+======================================== */
+
+.recruiter-application-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.recruiter-application-card {
+    background: white;
+    border-radius: 17px;
+    padding: 25px;
+    box-shadow: 0 7px 25px rgba(15, 23, 42, 0.06);
+    border: 1px solid #edf0f5;
+}
+
+
+/* ========================================
+   CARD HEADER
+======================================== */
+
+.application-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.application-job-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #2563eb;
+    margin-bottom: 6px;
+}
+
+.application-card-header h3 {
+    margin: 0;
+    color: #172033;
+    font-size: 22px;
+}
+
+.application-card-header p {
+    margin: 6px 0 0;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   STATUS
+======================================== */
+
+.application-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-applied {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-shortlisted {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.status-interview {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.status-selected {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-rejected {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.status-default {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+
+/* ========================================
+   STUDENT SECTION
+======================================== */
+
+.application-student-section {
+    padding: 22px 0;
+}
+
+.student-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.student-heading > span {
+    font-size: 30px;
+}
+
+.student-heading h4 {
+    margin: 0;
+    color: #172033;
+    font-size: 18px;
+}
+
+.student-heading p {
+    margin: 4px 0 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   STUDENT INFO GRID
+======================================== */
+
+.student-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.student-info-item {
+    background: #f8fafc;
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.student-info-item span {
+    display: block;
+    color: #6b7280;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.student-info-item strong {
+    display: block;
+    color: #172033;
+    font-size: 14px;
+    word-break: break-word;
+}
+
+
+/* ========================================
+   LINKS
+======================================== */
+
+.application-links {
+    padding: 20px 0;
+    border-top: 1px solid #edf0f5;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.application-links > div:first-child span {
+    color: #374151;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.application-link-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.application-link-buttons a,
+.link-disabled {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.application-link-buttons a {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.application-link-buttons a:hover {
+    background: #dbeafe;
+}
+
+.link-disabled {
+    background: #f3f4f6;
+    color: #9ca3af;
+}
+
+
+/* ========================================
+   STATUS UPDATE
+======================================== */
+
+.application-status-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.application-status-section > div:first-child span {
+    display: block;
+    color: #172033;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.application-status-section p {
+    margin: 5px 0 0;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.application-status-section select {
+    min-width: 170px;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+    color: #172033;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.application-status-section select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+
+/* ========================================
+   CARD FOOTER
+======================================== */
+
+.application-card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 15px;
+    color: #9ca3af;
+    font-size: 11px;
+}
+
+
+/* ========================================
+   NO APPLICATIONS
+======================================== */
+
+.no-applications-box {
+    background: white;
+    border-radius: 16px;
+    padding: 60px 30px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.no-applications-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.no-applications-box h3 {
+    margin: 0 0 8px;
+    color: #172033;
+    font-size: 21px;
+}
+
+.no-applications-box p {
+    margin: 0 auto 20px;
+    color: #6b7280;
+    max-width: 450px;
+}
+
+.no-applications-box button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.no-applications-box button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ========================================
+   LOADING
+======================================== */
+
+.recruiter-applications-loading {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.recruiter-applications-loading h2 {
+    color: #172033;
+    margin-bottom: 5px;
+}
+
+.recruiter-applications-loading p {
+    color: #6b7280;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .applications-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .student-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .recruiter-applications-page {
+        padding: 25px 5%;
+    }
+
+    .recruiter-applications-header {
+        flex-direction: column;
+    }
+
+    .application-card-header {
+        flex-direction: column;
+    }
+
+    .application-status {
+        align-self: flex-start;
+    }
+
+    .application-status-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .application-status-section select {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .recruiter-applications-header h1 {
+        font-size: 28px;
+    }
+
+    .applications-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .student-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recruiter-application-card {
+        padding: 20px;
+    }
+
+    .application-card-footer {
+        flex-direction: column;
+    }
+
+}

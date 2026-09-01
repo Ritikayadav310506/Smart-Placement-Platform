@@ -1,0 +1,692 @@
+/* =====================================================
+   ADMIN STUDENTS PAGE
+===================================================== */
+
+.admin-students-page {
+    min-height: 100vh;
+    background: #f7f9fc;
+    padding: 60px 0;
+}
+
+
+.admin-students-container {
+    width: min(1380px, 90%);
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.students-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+
+.students-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+.students-header h1 {
+    margin: 0;
+    color: #111827;
+    font-size: 44px;
+    line-height: 1.15;
+}
+
+
+.students-header p {
+    margin: 12px 0 0;
+    color: #64748b;
+    font-size: 18px;
+}
+
+
+.back-admin-btn {
+    border: 1px solid #d7dee9;
+    background: white;
+    color: #172033;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+.back-admin-btn:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+
+/* =====================================================
+   TOOLBAR
+===================================================== */
+
+.students-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+
+.student-count {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+
+.student-count strong {
+    color: #111827;
+    font-size: 28px;
+}
+
+
+.student-count span {
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+.student-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: min(500px, 100%);
+    background: white;
+    border: 1px solid #dce2eb;
+    border-radius: 12px;
+    padding: 0 16px;
+}
+
+
+.student-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 15px 5px;
+    color: #111827;
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   TABLE CARD
+===================================================== */
+
+.students-table-card {
+    background: white;
+    border: 1px solid #e1e7ef;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+}
+
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+thead {
+    background: #f8fafc;
+}
+
+
+th {
+    padding: 18px 22px;
+    text-align: left;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+
+td {
+    padding: 20px 22px;
+    border-top: 1px solid #edf1f5;
+    color: #475569;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+
+tbody tr:hover {
+    background: #fafcff;
+}
+
+
+/* =====================================================
+   STUDENT NAME
+===================================================== */
+
+.student-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 220px;
+}
+
+
+.student-avatar {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eaf1ff;
+    color: #2563eb;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+
+.student-name div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+
+.student-name strong {
+    color: #172033;
+    font-size: 15px;
+}
+
+
+.student-name span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   CGPA
+===================================================== */
+
+.cgpa-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 45px;
+    padding: 6px 9px;
+    border-radius: 7px;
+    background: #eef4ff;
+    color: #2563eb;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.student-actions {
+    display: flex;
+    gap: 8px;
+}
+
+
+.view-btn,
+.delete-btn {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+.view-btn {
+    background: #eef4ff;
+    color: #2563eb;
+}
+
+
+.view-btn:hover {
+    background: #dce8ff;
+}
+
+
+.delete-btn {
+    background: #fff0f0;
+    color: #dc2626;
+}
+
+
+.delete-btn:hover {
+    background: #ffe1e1;
+}
+
+
+.delete-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.empty-students {
+    background: white;
+    border: 1px solid #e1e7ef;
+    border-radius: 16px;
+    padding: 80px 30px;
+    text-align: center;
+}
+
+
+.empty-student-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+
+.empty-students h2 {
+    margin: 0 0 10px;
+    color: #172033;
+}
+
+
+.empty-students p {
+    margin: 0;
+    color: #64748b;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.students-loading {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.students-loader {
+    width: 42px;
+    height: 42px;
+    border: 4px solid #e2e8f0;
+    border-top-color: #2563eb;
+    border-radius: 50%;
+    animation: studentsSpin 0.8s linear infinite;
+    margin-bottom: 20px;
+}
+
+
+@keyframes studentsSpin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+.students-loading h2 {
+    margin: 0 0 8px;
+    color: #172033;
+}
+
+
+.students-loading p {
+    margin: 0;
+    color: #64748b;
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.students-error {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.students-error h2 {
+    color: #172033;
+}
+
+
+.students-error p {
+    color: #dc2626;
+}
+
+
+.retry-btn {
+    margin-top: 15px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.student-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+
+.student-modal {
+    width: min(700px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 25px 70px rgba(15, 23, 42, 0.25);
+}
+
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+
+.modal-header span {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+.modal-header h2 {
+    margin: 7px 0 0;
+    color: #172033;
+    font-size: 28px;
+}
+
+
+.modal-close {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: #f1f5f9;
+    color: #334155;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+.student-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+
+.detail-item {
+    padding: 15px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+
+.detail-item span {
+    display: block;
+    margin-bottom: 6px;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+.detail-item strong {
+    color: #172033;
+    font-size: 14px;
+    word-break: break-word;
+}
+
+
+.student-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+
+.student-links a {
+    text-decoration: none;
+    background: #eef4ff;
+    color: #2563eb;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .students-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+    .students-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .student-search {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .admin-students-page {
+        padding: 35px 0;
+    }
+
+
+    .students-header h1 {
+        font-size: 34px;
+    }
+
+
+    .students-header p {
+        font-size: 16px;
+    }
+
+
+    .student-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .student-modal {
+        padding: 22px;
+    }
+
+}
+/* =========================================
+   SEARCH BUTTON
+========================================= */
+
+.student-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.student-search input {
+    flex: 1;
+}
+
+.search-btn {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.search-btn:hover {
+    background: #1d4ed8;
+}
+
+.search-btn:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================================
+   CLEAR SEARCH BUTTON
+========================================= */
+
+.clear-search-btn {
+    border: 1px solid #d1d5db;
+    background: white;
+    color: #374151;
+    padding: 11px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.clear-search-btn:hover {
+    background: #f3f4f6;
+}
+
+
+/* =========================================
+   SEARCH RESULT INFO
+========================================= */
+
+.search-result-info {
+    margin: 16px 0;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.search-result-info strong {
+    color: #172033;
+}
+
+
+/* =========================================
+   CLEAR BUTTON IN EMPTY STATE
+========================================= */
+
+.clear-empty-search-btn {
+    margin-top: 20px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.clear-empty-search-btn:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .student-search {
+        flex-wrap: wrap;
+    }
+
+    .student-search input {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .search-btn,
+    .clear-search-btn {
+        flex: 1;
+    }
+
+}

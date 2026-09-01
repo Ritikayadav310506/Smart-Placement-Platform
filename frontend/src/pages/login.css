@@ -4,13 +4,11 @@
 
 .login-page {
     min-height: calc(100vh - 80px);
-    background: #f5f7fb;
-
     display: flex;
-    align-items: center;
     justify-content: center;
-
+    align-items: center;
     padding: 50px 20px;
+    background: #f8fafc;
 }
 
 
@@ -20,19 +18,12 @@
 
 .login-card {
     width: 100%;
-    max-width: 450px;
-
+    max-width: 720px;
     background: #ffffff;
-
     padding: 40px;
-
-    border-radius: 18px;
-
     border: 1px solid #e5e7eb;
-
-    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
-
-    box-sizing: border-box;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
 }
 
 
@@ -46,31 +37,182 @@
 }
 
 .login-header h1 {
-    margin: 0;
-
+    margin: 0 0 10px;
     font-size: 32px;
-    font-weight: 800;
-
+    font-weight: 700;
     color: #111827;
 }
 
 .login-header p {
-    margin: 10px 0 0;
-
+    margin: 0;
+    font-size: 15px;
     color: #6b7280;
-
-    font-size: 14px;
 }
 
 
 /* ========================================
-   FORM
+   ROLE SELECTION
+======================================== */
+
+.role-selection {
+    margin-bottom: 30px;
+}
+
+.role-selection h3 {
+    margin: 0 0 15px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #374151;
+}
+
+
+/* ========================================
+   ROLE OPTIONS
+======================================== */
+
+.role-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+
+/* ========================================
+   ROLE CARD
+======================================== */
+
+.role-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    padding: 22px 14px;
+
+    background: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Remove default button styling */
+
+.role-card:focus {
+    outline: none;
+}
+
+
+/* Hover */
+
+.role-card:hover {
+    border-color: #818cf8;
+    background: #f8f8ff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(79, 70, 229, 0.08);
+}
+
+
+/* Selected */
+
+.role-card.active {
+    border-color: #4f46e5;
+    background: #eef2ff;
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.12);
+}
+
+
+/* ========================================
+   ROLE ICON
+======================================== */
+
+.role-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 54px;
+    height: 54px;
+
+    margin-bottom: 12px;
+
+    border-radius: 50%;
+
+    background: #f3f4f6;
+
+    font-size: 26px;
+}
+
+.role-card.active .role-icon {
+    background: #e0e7ff;
+}
+
+
+/* ========================================
+   ROLE TITLE
+======================================== */
+
+.role-title {
+    margin-bottom: 7px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    color: #111827;
+}
+
+.role-card.active .role-title {
+    color: #3730a3;
+}
+
+
+/* ========================================
+   ROLE DESCRIPTION
+======================================== */
+
+.role-description {
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: #6b7280;
+}
+
+
+/* ========================================
+   SELECTED ROLE
+======================================== */
+
+.selected-role {
+    margin-bottom: 20px;
+    padding: 12px 15px;
+
+    border-radius: 8px;
+
+    background: #eef2ff;
+    color: #3730a3;
+
+    font-size: 14px;
+    text-align: center;
+}
+
+.selected-role strong {
+    font-weight: 700;
+}
+
+
+/* ========================================
+   LOGIN FORM
 ======================================== */
 
 .login-form {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+    width: 100%;
 }
 
 
@@ -81,14 +223,20 @@
 .form-group {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+
+    gap: 7px;
+
+    margin-bottom: 20px;
 }
+
+
+/* ========================================
+   LABEL
+======================================== */
 
 .form-group label {
     font-size: 14px;
-
     font-weight: 600;
-
     color: #374151;
 }
 
@@ -99,20 +247,18 @@
 
 .form-group input {
     width: 100%;
-
-    padding: 13px 15px;
-
     box-sizing: border-box;
 
-    border: 1px solid #d1d5db;
+    padding: 13px 14px;
 
-    border-radius: 9px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
 
     background: #ffffff;
 
     color: #111827;
 
-    font-size: 14px;
+    font-size: 15px;
 
     outline: none;
 
@@ -121,14 +267,20 @@
         box-shadow 0.2s ease;
 }
 
-.form-group input::placeholder {
-    color: #9ca3af;
-}
+
+/* Input focus */
 
 .form-group input:focus {
-    border-color: #2563eb;
+    border-color: #6366f1;
 
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.10);
+}
+
+
+/* Placeholder */
+
+.form-group input::placeholder {
+    color: #9ca3af;
 }
 
 
@@ -139,50 +291,56 @@
 .login-btn {
     width: 100%;
 
-    padding: 13px 18px;
+    padding: 14px 20px;
 
     margin-top: 5px;
 
     border: none;
+    border-radius: 8px;
 
-    border-radius: 9px;
-
-    background: #2563eb;
-
+    background: #4f46e5;
     color: #ffffff;
 
     font-size: 15px;
-
-    font-weight: 700;
+    font-weight: 600;
 
     cursor: pointer;
 
     transition:
         background 0.2s ease,
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+        transform 0.2s ease;
 }
 
-.login-btn:hover {
-    background: #1d4ed8;
-
+.login-btn:hover:not(:disabled) {
+    background: #4338ca;
     transform: translateY(-1px);
-
-    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
 }
 
-.login-btn:active {
+.login-btn:active:not(:disabled) {
     transform: translateY(0);
 }
 
 .login-btn:disabled {
-    background: #93c5fd;
-
+    opacity: 0.65;
     cursor: not-allowed;
+}
 
-    transform: none;
 
-    box-shadow: none;
+/* ========================================
+   SUCCESS MESSAGE
+======================================== */
+
+.login-success {
+    margin-bottom: 15px;
+    padding: 12px 14px;
+
+    border-radius: 8px;
+
+    background: #dcfce7;
+    color: #166534;
+
+    font-size: 14px;
+    font-weight: 500;
 }
 
 
@@ -191,87 +349,48 @@
 ======================================== */
 
 .login-error {
-    padding: 11px 13px;
+    margin-bottom: 15px;
+    padding: 12px 14px;
 
     border-radius: 8px;
 
-    background: #fef2f2;
+    background: #fee2e2;
+    color: #991b1b;
 
-    border: 1px solid #fecaca;
-
-    color: #dc2626;
-
-    font-size: 13px;
-
-    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
 }
 
 
 /* ========================================
-   REGISTER LINK
+   REGISTER SECTION
 ======================================== */
 
 .login-register {
     margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid #e5e7eb;
 
     text-align: center;
 
-    font-size: 14px;
-
     color: #6b7280;
-}
 
-.login-register a {
-    color: #2563eb;
-
-    font-weight: 600;
-
-    text-decoration: none;
-}
-
-.login-register a:hover {
-    text-decoration: underline;
+    font-size: 14px;
 }
 
 
 /* ========================================
-   RESPONSIVE
+   REGISTER BUTTON
 ======================================== */
 
-@media (max-width: 550px) {
-
-    .login-page {
-        padding: 30px 15px;
-    }
-
-    .login-card {
-        padding: 30px 22px;
-
-        border-radius: 14px;
-    }
-
-    .login-header h1 {
-        font-size: 28px;
-    }
-
-}
-.login-success {
-    padding: 11px 13px;
-    border-radius: 8px;
-
-    background: #ecfdf5;
-    border: 1px solid #a7f3d0;
-
-    color: #15803d;
-
-    font-size: 13px;
-    text-align: center;
-}
 .login-register button {
     border: none;
+    padding: 0;
+
     background: transparent;
 
-    color: #2563eb;
+    color: #4f46e5;
 
     font-size: 14px;
     font-weight: 600;
@@ -280,5 +399,86 @@
 }
 
 .login-register button:hover {
+    color: #3730a3;
     text-decoration: underline;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+
+    .login-page {
+        padding: 35px 15px;
+    }
+
+    .login-card {
+        padding: 30px 22px;
+    }
+
+    .role-options {
+        grid-template-columns: 1fr;
+    }
+
+    .role-card {
+        flex-direction: row;
+        text-align: left;
+        align-items: center;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .role-icon {
+        flex-shrink: 0;
+        margin-bottom: 0;
+    }
+
+    .role-description {
+        margin-top: 3px;
+    }
+
+    .login-header h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 400px) {
+
+    .login-card {
+        padding: 25px 17px;
+        border-radius: 12px;
+    }
+
+    .login-header h1 {
+        font-size: 25px;
+    }
+
+    .login-header p {
+        font-size: 14px;
+    }
+
+    .role-card {
+        padding: 14px;
+    }
+
+    .role-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 22px;
+    }
+
+    .role-title {
+        font-size: 15px;
+    }
+
+    .role-description {
+        font-size: 11px;
+    }
 }

@@ -1,10 +1,13 @@
 import { Link } from "react-router-dom";
+import "./Home.css";
 
 function Home() {
     return (
-        <main>
+        <main className="home-page">
 
-            {/* ================= HERO SECTION ================= */}
+            {/* =====================================================
+                HERO SECTION
+            ===================================================== */}
 
             <section className="hero">
 
@@ -20,7 +23,7 @@ function Home() {
                         <span>Find Your Opportunity.</span>
                     </h1>
 
-                    <p>
+                    <p className="hero-description">
                         Discover jobs, internships and placement opportunities
                         that match your skills, education and career goals.
                     </p>
@@ -43,19 +46,21 @@ function Home() {
 
                     </div>
 
+                    {/* HERO STATS */}
+
                     <div className="hero-stats">
 
-                        <div>
+                        <div className="hero-stat">
                             <strong>500+</strong>
                             <span>Opportunities</span>
                         </div>
 
-                        <div>
+                        <div className="hero-stat">
                             <strong>100+</strong>
                             <span>Companies</span>
                         </div>
 
-                        <div>
+                        <div className="hero-stat">
                             <strong>1000+</strong>
                             <span>Students</span>
                         </div>
@@ -64,14 +69,39 @@ function Home() {
 
                 </div>
 
+
+                {/* =================================================
+                    HERO DASHBOARD
+                ================================================= */}
+
                 <div className="hero-visual">
+
+                    <div className="dashboard-glow"></div>
 
                     <div className="dashboard-card">
 
+                        {/* Dashboard Header */}
+
                         <div className="dashboard-header">
-                            <span>Placement Dashboard</span>
+
+                            <div className="dashboard-title">
+
+                                <span className="dashboard-icon">
+                                    📊
+                                </span>
+
+                                <span>
+                                    Placement Dashboard
+                                </span>
+
+                            </div>
+
                             <span className="status-dot"></span>
+
                         </div>
+
+
+                        {/* Profile */}
 
                         <div className="profile-preview">
 
@@ -79,18 +109,35 @@ function Home() {
                                 👩‍💻
                             </div>
 
-                            <div>
-                                <h3>Student Profile</h3>
-                                <p>Profile Completion</p>
+                            <div className="profile-details">
+
+                                <h3>
+                                    Student Profile
+                                </h3>
+
+                                <p>
+                                    Profile Completion
+                                </p>
+
                             </div>
 
                         </div>
 
+
+                        {/* Profile Strength */}
+
                         <div className="progress-container">
 
                             <div className="progress-info">
-                                <span>Profile Strength</span>
-                                <strong>85%</strong>
+
+                                <span>
+                                    Profile Strength
+                                </span>
+
+                                <strong>
+                                    85%
+                                </strong>
+
                             </div>
 
                             <div className="progress-bar">
@@ -99,19 +146,49 @@ function Home() {
 
                         </div>
 
+
+                        {/* Job Match */}
+
                         <div className="job-match">
 
-                            <div>
-                                <span>🎯</span>
+                            <div className="job-match-left">
+
+                                <span className="job-match-icon">
+                                    🎯
+                                </span>
+
                                 <div>
-                                    <strong>Job Match</strong>
-                                    <p>Software Developer</p>
+
+                                    <strong>
+                                        Job Match
+                                    </strong>
+
+                                    <p>
+                                        Software Developer
+                                    </p>
+
                                 </div>
+
                             </div>
 
                             <strong className="match-score">
                                 92%
                             </strong>
+
+                        </div>
+
+
+                        {/* Dashboard Bottom */}
+
+                        <div className="dashboard-footer">
+
+                            <span>
+                                ✨ Smart recommendation
+                            </span>
+
+                            <span>
+                                Active
+                            </span>
 
                         </div>
 
@@ -122,7 +199,9 @@ function Home() {
             </section>
 
 
-            {/* ================= FEATURES ================= */}
+            {/* =====================================================
+                FEATURES SECTION
+            ===================================================== */}
 
             <section
                 className="features section"
@@ -131,7 +210,9 @@ function Home() {
 
                 <div className="section-heading">
 
-                    <span>WHY SMART PLACEMENT?</span>
+                    <span>
+                        WHY SMART PLACEMENT?
+                    </span>
 
                     <h2>
                         Everything you need for your placement journey
@@ -144,7 +225,10 @@ function Home() {
 
                 </div>
 
+
                 <div className="feature-grid">
+
+                    {/* FEATURE 1 */}
 
                     <div className="feature-card">
 
@@ -152,15 +236,23 @@ function Home() {
                             🎯
                         </div>
 
-                        <h3>Smart Job Matching</h3>
+                        <h3>
+                            Smart Job Matching
+                        </h3>
 
                         <p>
                             Find opportunities that match your skills,
                             branch, CGPA and career preferences.
                         </p>
 
+                        <span className="card-arrow">
+                            →
+                        </span>
+
                     </div>
 
+
+                    {/* FEATURE 2 */}
 
                     <div className="feature-card">
 
@@ -168,15 +260,23 @@ function Home() {
                             💼
                         </div>
 
-                        <h3>Jobs & Internships</h3>
+                        <h3>
+                            Jobs & Internships
+                        </h3>
 
                         <p>
                             Explore job and internship opportunities
                             from companies looking for talented students.
                         </p>
 
+                        <span className="card-arrow">
+                            →
+                        </span>
+
                     </div>
 
+
+                    {/* FEATURE 3 */}
 
                     <div className="feature-card">
 
@@ -184,12 +284,18 @@ function Home() {
                             📊
                         </div>
 
-                        <h3>Application Tracking</h3>
+                        <h3>
+                            Application Tracking
+                        </h3>
 
                         <p>
                             Track every application and stay updated
                             throughout your placement process.
                         </p>
+
+                        <span className="card-arrow">
+                            →
+                        </span>
 
                     </div>
 
@@ -198,7 +304,9 @@ function Home() {
             </section>
 
 
-            {/* ================= HOW IT WORKS ================= */}
+            {/* =====================================================
+                HOW IT WORKS
+            ===================================================== */}
 
             <section
                 className="how-it-works section"
@@ -207,16 +315,25 @@ function Home() {
 
                 <div className="section-heading">
 
-                    <span>HOW IT WORKS</span>
+                    <span>
+                        HOW IT WORKS
+                    </span>
 
                     <h2>
                         Start your placement journey in 3 simple steps
                     </h2>
 
+                    <p>
+                        From creating your profile to getting selected,
+                        everything becomes easier in one place.
+                    </p>
+
                 </div>
 
 
                 <div className="steps">
+
+                    {/* STEP 1 */}
 
                     <div className="step">
 
@@ -224,7 +341,9 @@ function Home() {
                             01
                         </div>
 
-                        <h3>Create Your Profile</h3>
+                        <h3>
+                            Create Your Profile
+                        </h3>
 
                         <p>
                             Add your education, skills, CGPA, projects
@@ -234,13 +353,17 @@ function Home() {
                     </div>
 
 
+                    {/* STEP 2 */}
+
                     <div className="step">
 
                         <div className="step-number">
                             02
                         </div>
 
-                        <h3>Discover Opportunities</h3>
+                        <h3>
+                            Discover Opportunities
+                        </h3>
 
                         <p>
                             Explore jobs and internships relevant
@@ -250,13 +373,17 @@ function Home() {
                     </div>
 
 
+                    {/* STEP 3 */}
+
                     <div className="step">
 
                         <div className="step-number">
                             03
                         </div>
 
-                        <h3>Apply & Track</h3>
+                        <h3>
+                            Apply & Track
+                        </h3>
 
                         <p>
                             Apply for suitable opportunities and
@@ -270,11 +397,13 @@ function Home() {
             </section>
 
 
-            {/* ================= CTA ================= */}
+            {/* =====================================================
+                CTA SECTION
+            ===================================================== */}
 
             <section className="cta">
 
-                <div>
+                <div className="cta-content">
 
                     <span>
                         READY TO TAKE THE NEXT STEP?
@@ -299,7 +428,6 @@ function Home() {
                 </div>
 
             </section>
-
 
         </main>
     );

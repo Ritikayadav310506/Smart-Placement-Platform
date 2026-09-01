@@ -1,0 +1,355 @@
+.manage-students-page {
+    min-height: 100vh;
+    padding: 50px 30px;
+    background: #f8fafc;
+}
+
+.manage-students-container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.manage-students-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.manage-students-header span {
+    font-size: 13px;
+    font-weight: 700;
+    color: #2563eb;
+    letter-spacing: 1.5px;
+}
+
+.manage-students-header h1 {
+    margin: 8px 0;
+    font-size: 38px;
+    color: #111827;
+}
+
+.manage-students-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 16px;
+}
+
+.back-admin-btn {
+    padding: 13px 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+    background: white;
+    color: #111827;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-admin-btn:hover {
+    background: #f1f5f9;
+}
+
+
+/* ========================================
+   MESSAGES
+======================================== */
+
+.students-success,
+.students-error {
+    padding: 15px 18px;
+    border-radius: 9px;
+    margin-bottom: 25px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.students-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.students-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+
+/* ========================================
+   STUDENT DETAILS
+======================================== */
+
+.student-details-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.student-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.student-details-header span {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.student-details-header h2 {
+    margin: 7px 0 0;
+    color: #111827;
+    font-size: 26px;
+}
+
+.close-details-btn {
+    border: none;
+    background: #f1f5f9;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.close-details-btn:hover {
+    background: #e2e8f0;
+}
+
+.student-details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.student-details-grid > div {
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.student-details-grid strong {
+    display: block;
+    color: #374151;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.student-details-grid p {
+    margin: 0;
+    color: #111827;
+    word-break: break-word;
+}
+
+.student-details-grid a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.student-details-grid a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   STUDENT LIST
+======================================== */
+
+.students-list-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.students-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.students-list-header h2 {
+    margin: 0 0 6px;
+    color: #111827;
+    font-size: 24px;
+}
+
+.students-list-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+
+/* ========================================
+   TABLE
+======================================== */
+
+.students-table-wrapper {
+    overflow-x: auto;
+}
+
+.students-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+}
+
+.students-table th,
+.students-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.students-table th {
+    background: #f8fafc;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.students-table td {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.students-table td strong {
+    color: #111827;
+}
+
+
+/* ========================================
+   ACTIONS
+======================================== */
+
+.student-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.view-student-btn,
+.delete-student-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.view-student-btn {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.view-student-btn:hover {
+    background: #bfdbfe;
+}
+
+.delete-student-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.delete-student-btn:hover {
+    background: #fecaca;
+}
+
+
+/* ========================================
+   NO STUDENTS
+======================================== */
+
+.no-students {
+    text-align: center;
+    padding: 70px 20px;
+    color: #64748b;
+}
+
+.no-students-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.no-students h3 {
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.no-students p {
+    margin: 0;
+}
+
+
+/* ========================================
+   LOADING
+======================================== */
+
+.manage-students-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #f8fafc;
+}
+
+.manage-students-loading h2 {
+    color: #111827;
+}
+
+.manage-students-loading p {
+    color: #64748b;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .manage-students-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .student-details-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .manage-students-page {
+        padding: 30px 15px;
+    }
+
+    .manage-students-header h1 {
+        font-size: 30px;
+    }
+
+    .student-details-card,
+    .students-list-card {
+        padding: 20px;
+    }
+
+    .student-details-grid {
+        grid-template-columns: 1fr;
+    }
+}

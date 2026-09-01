@@ -1,0 +1,463 @@
+/* ========================================
+   PAGE
+======================================== */
+
+.recruiter-job-details-page {
+    min-height: 100vh;
+    padding: 40px 7%;
+    background: #f5f7fb;
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.recruiter-job-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.details-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.recruiter-job-details-header h1 {
+    margin: 0;
+    font-size: 36px;
+    color: #172033;
+}
+
+.recruiter-job-details-header p {
+    margin-top: 8px;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   HEADER BUTTONS
+======================================== */
+
+.details-header-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.details-dashboard-btn,
+.details-jobs-btn {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.details-dashboard-btn {
+    background: #e8eefc;
+    color: #2563eb;
+}
+
+.details-jobs-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.details-dashboard-btn:hover,
+.details-jobs-btn:hover {
+    opacity: 0.9;
+}
+
+
+/* ========================================
+   ERROR
+======================================== */
+
+.details-error-message {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+    color: #be123c;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.job-details-hero {
+    background: white;
+    border-radius: 18px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.07);
+    margin-bottom: 25px;
+}
+
+.job-details-hero-content {
+    flex: 1;
+}
+
+.job-details-badge {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.job-details-hero h2 {
+    margin: 0;
+    font-size: 32px;
+    color: #172033;
+}
+
+.job-company {
+    margin: 12px 0 5px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.job-location {
+    margin: 5px 0;
+    color: #6b7280;
+}
+
+
+/* ========================================
+   HERO ACTIONS
+======================================== */
+
+.job-details-hero-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.details-edit-btn,
+.details-delete-btn {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.details-edit-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.details-delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.details-edit-btn:hover {
+    background: #1d4ed8;
+}
+
+.details-delete-btn:hover {
+    background: #fecaca;
+}
+
+.details-delete-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.job-details-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* ========================================
+   CARD
+======================================== */
+
+.job-details-card {
+    background: white;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.details-card-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf0f5;
+    margin-bottom: 22px;
+}
+
+.details-card-heading > span {
+    font-size: 25px;
+}
+
+.details-card-heading h3 {
+    margin: 0;
+    color: #172033;
+    font-size: 20px;
+}
+
+.details-card-heading p {
+    margin: 5px 0 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   JOB INFO GRID
+======================================== */
+
+.job-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.job-info-item {
+    background: #f8fafc;
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+    padding: 17px;
+}
+
+.job-info-item span {
+    display: block;
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 7px;
+}
+
+.job-info-item strong {
+    color: #172033;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   DESCRIPTION
+======================================== */
+
+.job-description-content {
+    line-height: 1.8;
+    color: #374151;
+    white-space: pre-wrap;
+}
+
+.job-description-content p {
+    margin: 0;
+}
+
+.no-description {
+    color: #9ca3af;
+    font-style: italic;
+}
+
+
+/* ========================================
+   COMPANY
+======================================== */
+
+.company-details {
+    background: #f8fafc;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.company-details h3 {
+    margin: 0 0 8px;
+    color: #172033;
+    font-size: 20px;
+}
+
+.company-details p {
+    margin: 0;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   BOTTOM ACTIONS
+======================================== */
+
+.job-details-bottom-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.job-details-bottom-actions button {
+    border: none;
+    background: white;
+    color: #2563eb;
+    padding: 13px 20px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.job-details-bottom-actions button:hover {
+    background: #eff6ff;
+}
+
+
+/* ========================================
+   LOADING
+======================================== */
+
+.recruiter-job-details-loading {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.recruiter-job-details-loading h2 {
+    color: #172033;
+    margin-bottom: 5px;
+}
+
+.recruiter-job-details-loading p {
+    color: #6b7280;
+}
+
+
+/* ========================================
+   ERROR BOX
+======================================== */
+
+.recruiter-job-details-error-box {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.details-error-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.recruiter-job-details-error-box h2 {
+    color: #172033;
+    margin-bottom: 8px;
+}
+
+.recruiter-job-details-error-box p {
+    color: #6b7280;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.recruiter-job-details-error-box button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 800px) {
+
+    .recruiter-job-details-page {
+        padding: 25px 5%;
+    }
+
+    .recruiter-job-details-header {
+        flex-direction: column;
+    }
+
+    .job-details-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .job-details-hero-actions {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .details-edit-btn,
+    .details-delete-btn {
+        flex: 1;
+    }
+
+    .job-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .job-details-bottom-actions {
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .recruiter-job-details-header h1 {
+        font-size: 28px;
+    }
+
+    .job-details-hero {
+        padding: 25px;
+    }
+
+    .job-details-hero h2 {
+        font-size: 25px;
+    }
+
+    .job-details-card {
+        padding: 20px;
+    }
+
+    .job-details-hero-actions {
+        flex-direction: column;
+    }
+
+}

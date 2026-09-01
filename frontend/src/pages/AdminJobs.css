@@ -1,0 +1,370 @@
+.admin-jobs-page {
+    min-height: 100vh;
+    padding: 50px 30px;
+    background: #f8fafc;
+}
+
+.admin-jobs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.admin-jobs-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.admin-jobs-header span {
+    font-size: 13px;
+    font-weight: 700;
+    color: #6366f1;
+    letter-spacing: 1.5px;
+}
+
+.admin-jobs-header h1 {
+    margin: 8px 0;
+    font-size: 36px;
+    color: #111827;
+}
+
+.admin-jobs-header p {
+    margin: 0;
+    color: #6b7280;
+}
+
+
+/* ========================================
+   DASHBOARD BUTTON
+======================================== */
+
+.back-dashboard-btn {
+    padding: 12px 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+    color: #374151;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.back-dashboard-btn:hover {
+    background: #f3f4f6;
+}
+
+
+/* ========================================
+   FORM CARD
+======================================== */
+
+.job-form-card,
+.admin-job-list {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+
+/* ========================================
+   SECTION HEADING
+======================================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: #111827;
+}
+
+.section-heading span {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   FORM
+======================================== */
+
+.job-form {
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+    color: #111827;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* ========================================
+   FORM BUTTONS
+======================================== */
+
+.job-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.save-job-btn,
+.cancel-edit-btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.save-job-btn {
+    background: #4f46e5;
+    color: white;
+}
+
+.save-job-btn:hover {
+    background: #4338ca;
+}
+
+.save-job-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.cancel-edit-btn {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.cancel-edit-btn:hover {
+    background: #d1d5db;
+}
+
+
+/* ========================================
+   SUCCESS / ERROR
+======================================== */
+
+.admin-success {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.admin-error {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+
+/* ========================================
+   JOB TABLE
+======================================== */
+
+.admin-jobs-table-wrapper {
+    overflow-x: auto;
+}
+
+.admin-jobs-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+.admin-jobs-table th,
+.admin-jobs-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.admin-jobs-table th {
+    background: #f9fafb;
+    color: #374151;
+    font-size: 13px;
+}
+
+.admin-jobs-table td {
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.admin-jobs-table td strong {
+    color: #111827;
+}
+
+
+/* ========================================
+   ACTION BUTTONS
+======================================== */
+
+.job-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-job-btn,
+.delete-job-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.edit-job-btn {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.edit-job-btn:hover {
+    background: #c7d2fe;
+}
+
+.delete-job-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.delete-job-btn:hover {
+    background: #fecaca;
+}
+
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.no-admin-jobs {
+    text-align: center;
+    padding: 50px 20px;
+    color: #6b7280;
+}
+
+.no-admin-jobs h3 {
+    color: #374151;
+}
+
+
+/* ========================================
+   LOADING
+======================================== */
+
+.admin-jobs-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #f8fafc;
+}
+
+.admin-jobs-loading h2 {
+    color: #111827;
+}
+
+.admin-jobs-loading p {
+    color: #6b7280;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .admin-jobs-page {
+        padding: 30px 15px;
+    }
+
+    .admin-jobs-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-jobs-header h1 {
+        font-size: 28px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .job-form-card,
+    .admin-job-list {
+        padding: 20px;
+    }
+
+    .job-form-actions {
+        justify-content: stretch;
+        flex-direction: column;
+    }
+
+    .save-job-btn,
+    .cancel-edit-btn {
+        width: 100%;
+    }
+}

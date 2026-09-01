@@ -1,0 +1,1483 @@
+/* =========================================================
+   SMART PLACEMENT PLATFORM
+   HOME PAGE
+========================================================= */
+
+
+/* =========================================================
+   BASE
+========================================================= */
+
+.home-page {
+    width: 100%;
+    overflow: hidden;
+    color: #111827;
+}
+
+.home-page *,
+.home-page *::before,
+.home-page *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   COMMON SECTION
+========================================================= */
+
+.home-page .section {
+    width: 100%;
+    padding: 110px 7%;
+}
+
+.home-page .section-heading {
+    max-width: 900px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+
+/* Small blue heading */
+
+.home-page .section-heading > span {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    color: #2563eb;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+
+/* BIG MAIN SECTION HEADING */
+
+.home-page .section-heading h2 {
+    margin: 0 auto 20px;
+
+    max-width: 850px;
+
+    color: #111827;
+
+    font-size: clamp(42px, 5vw, 60px);
+
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+
+    font-weight: 850;
+}
+
+
+/* Description smaller than heading */
+
+.home-page .section-heading p {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #64748b;
+
+    font-size: 17px;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.home-page .hero {
+    position: relative;
+
+    min-height: calc(100vh - 70px);
+
+    padding: 85px 7%;
+
+    display: grid;
+
+    grid-template-columns: 1.05fr 0.95fr;
+
+    align-items: center;
+
+    gap: 70px;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(37, 99, 235, 0.12),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(99, 102, 241, 0.12),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #f8fafc,
+            #f1f5ff
+        );
+}
+
+
+/* Decorative background circle */
+
+.home-page .hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    top: -180px;
+    right: 20%;
+
+    border-radius: 50%;
+
+    background: rgba(59, 130, 246, 0.08);
+
+    filter: blur(2px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.home-page .hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 720px;
+}
+
+
+/* =========================================================
+   HERO BADGE
+========================================================= */
+
+.home-page .hero-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 10px 17px;
+
+    margin-bottom: 25px;
+
+    border: 1px solid #bfdbfe;
+
+    border-radius: 999px;
+
+    background: rgba(239, 246, 255, 0.9);
+
+    color: #2563eb;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+
+    box-shadow:
+        0 8px 25px rgba(37, 99, 235, 0.08);
+}
+
+
+/* =========================================================
+   HERO MAIN HEADING
+========================================================= */
+
+.home-page .hero h1 {
+    margin: 0;
+
+    color: #111827;
+
+    font-size: clamp(48px, 6vw, 78px);
+
+    line-height: 1.03;
+
+    letter-spacing: -3px;
+
+    font-weight: 850;
+}
+
+
+.home-page .hero h1 span {
+    color: #2563eb;
+}
+
+
+/* =========================================================
+   HERO DESCRIPTION
+========================================================= */
+
+.home-page .hero-description {
+    max-width: 620px;
+
+    margin: 28px 0 35px;
+
+    color: #64748b;
+
+    font-size: 18px;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+========================================================= */
+
+.home-page .hero-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+.home-page .primary-btn,
+.home-page .secondary-btn {
+    min-height: 52px;
+
+    padding: 0 25px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 750;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+
+/* Primary */
+
+.home-page .primary-btn {
+    background: #2563eb;
+
+    color: white;
+
+    box-shadow:
+        0 12px 28px rgba(37, 99, 235, 0.25);
+}
+
+
+.home-page .primary-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 18px 35px rgba(37, 99, 235, 0.32);
+}
+
+
+/* Secondary */
+
+.home-page .secondary-btn {
+    border: 1px solid #dbe3ef;
+
+    background: white;
+
+    color: #1e293b;
+
+    box-shadow:
+        0 8px 20px rgba(15, 23, 42, 0.04);
+}
+
+
+.home-page .secondary-btn:hover {
+    transform: translateY(-3px);
+
+    background: #f8fafc;
+
+    box-shadow:
+        0 12px 25px rgba(15, 23, 42, 0.08);
+}
+
+
+/* =========================================================
+   HERO STATS
+========================================================= */
+
+.home-page .hero-stats {
+    display: flex;
+
+    align-items: center;
+
+    gap: 45px;
+
+    margin-top: 50px;
+}
+
+
+.home-page .hero-stat {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.home-page .hero-stat strong {
+    color: #111827;
+
+    font-size: 26px;
+
+    font-weight: 850;
+}
+
+
+.home-page .hero-stat span {
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   HERO VISUAL
+========================================================= */
+
+.home-page .hero-visual {
+    position: relative;
+
+    min-height: 480px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* Glow behind dashboard */
+
+.home-page .dashboard-glow {
+    position: absolute;
+
+    width: 360px;
+    height: 360px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(37, 99, 235, 0.18),
+            transparent 68%
+        );
+
+    filter: blur(5px);
+}
+
+
+/* =========================================================
+   DASHBOARD CARD
+========================================================= */
+
+.home-page .dashboard-card {
+    position: relative;
+
+    z-index: 2;
+
+    width: min(100%, 440px);
+
+    padding: 28px;
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    box-shadow:
+        0 35px 80px rgba(15, 23, 42, 0.14),
+        0 8px 25px rgba(37, 99, 235, 0.08);
+
+    backdrop-filter: blur(15px);
+
+    /* IMPORTANT: dashboard straight */
+
+    transform: none;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.home-page .dashboard-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 42px 90px rgba(15, 23, 42, 0.18),
+        0 10px 30px rgba(37, 99, 235, 0.10);
+}
+
+
+/* =========================================================
+   DASHBOARD HEADER
+========================================================= */
+
+.home-page .dashboard-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding-bottom: 19px;
+
+    border-bottom: 1px solid #eef2f7;
+
+    color: #334155;
+
+    font-size: 14px;
+
+    font-weight: 750;
+}
+
+
+.home-page .dashboard-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.home-page .dashboard-icon {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #eff6ff;
+
+    font-size: 17px;
+}
+
+
+.home-page .status-dot {
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    background: #22c55e;
+
+    box-shadow:
+        0 0 0 5px rgba(34, 197, 94, 0.12);
+}
+
+
+/* =========================================================
+   PROFILE
+========================================================= */
+
+.home-page .profile-preview {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 27px;
+}
+
+
+.home-page .profile-avatar {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eff6ff,
+            #dbeafe
+        );
+
+    font-size: 28px;
+
+    box-shadow:
+        0 8px 18px rgba(37, 99, 235, 0.08);
+}
+
+
+.home-page .profile-details h3 {
+    margin: 0 0 4px;
+
+    color: #111827;
+
+    font-size: 17px;
+}
+
+
+.home-page .profile-details p {
+    margin: 0;
+
+    color: #94a3b8;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+.home-page .progress-container {
+    margin-top: 31px;
+}
+
+
+.home-page .progress-info {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 9px;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+.home-page .progress-info strong {
+    color: #2563eb;
+}
+
+
+.home-page .progress-bar {
+    width: 100%;
+
+    height: 9px;
+
+    overflow: hidden;
+
+    border-radius: 999px;
+
+    background: #e5e7eb;
+}
+
+
+.home-page .progress-bar div {
+    width: 85%;
+
+    height: 100%;
+
+    border-radius: inherit;
+
+    background:
+        linear-gradient(
+            90deg,
+            #2563eb,
+            #6366f1
+        );
+}
+
+
+/* =========================================================
+   JOB MATCH
+========================================================= */
+
+.home-page .job-match {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 28px;
+
+    padding: 17px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f8fafc,
+            #f1f5ff
+        );
+}
+
+
+.home-page .job-match-left {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.home-page .job-match-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: #dbeafe;
+
+    font-size: 19px;
+}
+
+
+.home-page .job-match strong {
+    color: #1e293b;
+
+    font-size: 14px;
+}
+
+
+.home-page .job-match p {
+    margin: 4px 0 0;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+}
+
+
+.home-page .job-match .match-score {
+    color: #16a34a;
+
+    font-size: 19px;
+
+    font-weight: 850;
+}
+
+
+/* =========================================================
+   DASHBOARD FOOTER
+========================================================= */
+
+.home-page .dashboard-footer {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 20px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+
+.home-page .dashboard-footer span:last-child {
+    padding: 5px 9px;
+
+    border-radius: 999px;
+
+    background: #ecfdf5;
+
+    color: #16a34a;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   FEATURES
+========================================================= */
+
+.home-page .features {
+    background: #ffffff;
+}
+
+
+.home-page .feature-grid {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================================================
+   FEATURE CARD
+========================================================= */
+
+.home-page .feature-card {
+    position: relative;
+
+    padding: 34px;
+
+    min-height: 260px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 18px;
+
+    background: white;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+
+.home-page .feature-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    top: -60px;
+    right: -60px;
+
+    border-radius: 50%;
+
+    background: #eff6ff;
+}
+
+
+.home-page .feature-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #bfdbfe;
+
+    box-shadow:
+        0 20px 45px rgba(15, 23, 42, 0.09);
+}
+
+
+/* =========================================================
+   FEATURE ICON
+========================================================= */
+
+.home-page .feature-icon {
+    position: relative;
+
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 22px;
+
+    border-radius: 15px;
+
+    background: #eff6ff;
+
+    font-size: 26px;
+}
+
+
+/* =========================================================
+   FEATURE TITLE
+========================================================= */
+
+.home-page .feature-card h3 {
+    margin: 0 0 12px;
+
+    color: #111827;
+
+    font-size: 20px;
+
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   FEATURE DESCRIPTION
+========================================================= */
+
+.home-page .feature-card p {
+    margin: 0;
+
+    max-width: 310px;
+
+    color: #64748b;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+/* Arrow */
+
+.home-page .card-arrow {
+    position: absolute;
+
+    right: 30px;
+    bottom: 25px;
+
+    color: #2563eb;
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+    opacity: 0;
+
+    transform: translateX(-8px);
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.home-page .feature-card:hover .card-arrow {
+    opacity: 1;
+
+    transform: translateX(0);
+}
+
+
+/* =========================================================
+   HOW IT WORKS
+========================================================= */
+
+.home-page .how-it-works {
+    background:
+        linear-gradient(
+            180deg,
+            #f8fafc,
+            #f1f5f9
+        );
+}
+
+
+/* =========================================================
+   STEPS
+========================================================= */
+
+.home-page .steps {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    position: relative;
+}
+
+
+/* Connecting line */
+
+.home-page .steps::before {
+    content: "";
+
+    position: absolute;
+
+    top: 58px;
+
+    left: 17%;
+
+    right: 17%;
+
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #bfdbfe,
+            #93c5fd,
+            #bfdbfe
+        );
+
+    z-index: 0;
+}
+
+
+/* =========================================================
+   STEP CARD
+========================================================= */
+
+.home-page .step {
+    position: relative;
+
+    z-index: 1;
+
+    padding: 34px;
+
+    min-height: 245px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 18px;
+
+    background: white;
+
+    box-shadow:
+        0 8px 25px rgba(15, 23, 42, 0.04);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.home-page .step:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 20px 40px rgba(15, 23, 42, 0.09);
+}
+
+
+/* =========================================================
+   STEP NUMBER
+========================================================= */
+
+.home-page .step-number {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 23px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #4f46e5
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 850;
+
+    box-shadow:
+        0 10px 22px rgba(37, 99, 235, 0.22);
+}
+
+
+/* =========================================================
+   STEP TITLE
+========================================================= */
+
+.home-page .step h3 {
+    margin: 0 0 12px;
+
+    color: #111827;
+
+    font-size: 20px;
+
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   STEP DESCRIPTION
+========================================================= */
+
+.home-page .step p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.home-page .cta {
+    position: relative;
+
+    padding: 110px 7%;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1d4ed8,
+            #4338ca
+        );
+
+    color: white;
+}
+
+
+/* CTA decoration */
+
+.home-page .cta::before {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    top: -150px;
+    left: -100px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+.home-page .cta::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    bottom: -200px;
+    right: -100px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.07);
+}
+
+
+.home-page .cta-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 800px;
+
+    margin: auto;
+}
+
+
+/* CTA small text */
+
+.home-page .cta span {
+    display: inline-block;
+
+    margin-bottom: 16px;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 2.5px;
+
+    opacity: 0.9;
+}
+
+
+/* CTA heading */
+
+.home-page .cta h2 {
+    margin: 0 0 18px;
+
+    font-size: clamp(38px, 5vw, 58px);
+
+    line-height: 1.1;
+
+    letter-spacing: -1.5px;
+}
+
+
+/* CTA paragraph */
+
+.home-page .cta p {
+    max-width: 550px;
+
+    margin: 0 auto 32px;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    opacity: 0.9;
+}
+
+
+/* CTA button */
+
+.home-page .cta-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 54px;
+
+    padding: 0 28px;
+
+    border-radius: 10px;
+
+    background: white;
+
+    color: #1d4ed8;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.home-page .cta-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 18px 38px rgba(0, 0, 0, 0.22);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .home-page .hero {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        padding-top: 75px;
+
+        padding-bottom: 90px;
+
+        gap: 65px;
+    }
+
+
+    .home-page .hero-content {
+        max-width: 760px;
+
+        margin: auto;
+    }
+
+
+    .home-page .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    .home-page .hero-buttons {
+        justify-content: center;
+    }
+
+
+    .home-page .hero-stats {
+        justify-content: center;
+    }
+
+
+    .home-page .hero-visual {
+        min-height: 430px;
+    }
+
+
+    .home-page .feature-grid,
+    .home-page .steps {
+        grid-template-columns: 1fr;
+
+        max-width: 650px;
+    }
+
+
+    .home-page .steps::before {
+        display: none;
+    }
+
+
+    .home-page .feature-card,
+    .home-page .step {
+        text-align: center;
+    }
+
+
+    .home-page .feature-icon,
+    .home-page .step-number {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .home-page .feature-card p {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .home-page .section {
+        padding: 75px 20px;
+    }
+
+
+    .home-page .section-heading {
+        margin-bottom: 45px;
+    }
+
+
+    .home-page .section-heading > span {
+        font-size: 12px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .home-page .section-heading h2 {
+        font-size: 35px;
+
+        letter-spacing: -1.2px;
+    }
+
+
+    .home-page .section-heading p {
+        font-size: 15px;
+    }
+
+
+    /* Hero */
+
+    .home-page .hero {
+        min-height: auto;
+
+        padding: 55px 20px 75px;
+
+        gap: 50px;
+    }
+
+
+    .home-page .hero-badge {
+        font-size: 10px;
+
+        letter-spacing: 1px;
+    }
+
+
+    .home-page .hero h1 {
+        font-size: 43px;
+
+        letter-spacing: -1.8px;
+    }
+
+
+    .home-page .hero-description {
+        font-size: 16px;
+
+        line-height: 1.65;
+    }
+
+
+    /* Buttons */
+
+    .home-page .hero-buttons {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+
+    .home-page .primary-btn,
+    .home-page .secondary-btn {
+        width: 100%;
+    }
+
+
+    /* Stats */
+
+    .home-page .hero-stats {
+        gap: 18px;
+
+        justify-content: space-between;
+    }
+
+
+    .home-page .hero-stat strong {
+        font-size: 21px;
+    }
+
+
+    .home-page .hero-stat span {
+        font-size: 11px;
+    }
+
+
+    /* Dashboard */
+
+    .home-page .hero-visual {
+        min-height: auto;
+    }
+
+
+    .home-page .dashboard-card {
+        width: 100%;
+
+        padding: 21px;
+
+        border-radius: 19px;
+
+        transform: none;
+    }
+
+
+    .home-page .dashboard-glow {
+        width: 280px;
+
+        height: 280px;
+    }
+
+
+    /* Feature */
+
+    .home-page .feature-card {
+        padding: 27px;
+
+        min-height: auto;
+    }
+
+
+    .home-page .feature-card h3 {
+        font-size: 19px;
+    }
+
+
+    .home-page .feature-card p {
+        font-size: 14px;
+    }
+
+
+    /* Steps */
+
+    .home-page .step {
+        padding: 27px;
+
+        min-height: auto;
+    }
+
+
+    .home-page .step h3 {
+        font-size: 19px;
+    }
+
+
+    .home-page .step p {
+        font-size: 14px;
+    }
+
+
+    /* CTA */
+
+    .home-page .cta {
+        padding: 80px 20px;
+    }
+
+
+    .home-page .cta h2 {
+        font-size: 36px;
+    }
+
+
+    .home-page .cta p {
+        font-size: 15px;
+    }
+
+
+    .home-page .cta-btn {
+        width: 100%;
+    }
+
+}

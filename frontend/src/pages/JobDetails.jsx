@@ -9,6 +9,7 @@ function JobDetails() {
     const navigate = useNavigate();
 
     const [job, setJob] = useState(null);
+
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
 
@@ -16,25 +17,43 @@ function JobDetails() {
     const [applicationMessage, setApplicationMessage] = useState("");
     const [applicationError, setApplicationError] = useState("");
 
-    // ========================================
+
+    // =====================================================
     // FETCH JOB DETAILS
-    // ========================================
+    // =====================================================
 
     useEffect(() => {
+
         const fetchJob = async () => {
+
             try {
+
+                setLoading(true);
+                setError("");
+
                 const response = await axios.get(
                     `http://localhost:5000/api/jobs/${id}`
                 );
 
-                if (response.data.success) {
+                if (response.data?.success && response.data?.job) {
+
                     setJob(response.data.job);
+
                 } else {
-                    setError("Job not found");
+
+                    setError(
+                        response.data?.message ||
+                        "Job not found."
+                    );
+
                 }
 
             } catch (err) {
-                console.error("Job details error:", err);
+
+                console.error(
+                    "Job details error:",
+                    err
+                );
 
                 setError(
                     err.response?.data?.message ||
@@ -42,62 +61,104 @@ function JobDetails() {
                 );
 
             } finally {
+
                 setLoading(false);
+
             }
+
         };
 
-        fetchJob();
+        if (id) {
+            fetchJob();
+        } else {
+
+            setError("Invalid job ID.");
+            setLoading(false);
+
+        }
+
     }, [id]);
 
 
-    // ========================================
+    // =====================================================
     // APPLY FOR JOB
-    // ========================================
+    // =====================================================
 
     const handleApply = async () => {
 
         const token = localStorage.getItem("token");
 
-        // User not logged in
+        // ---------------------------------------------
+        // USER NOT LOGGED IN
+        // ---------------------------------------------
+
         if (!token) {
+
             navigate("/login");
             return;
+
         }
+
 
         setApplying(true);
         setApplicationMessage("");
         setApplicationError("");
 
+
         try {
 
             const response = await axios.post(
+
                 `http://localhost:5000/api/applications/apply/${id}`,
+
                 {},
+
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
                     }
                 }
+
             );
 
-            if (response.data.success) {
+
+            if (response.data?.success) {
 
                 setApplicationMessage(
                     response.data.message ||
                     "Application submitted successfully!"
                 );
 
-                // Go to dashboard after successful application
+
+                // Redirect after successful application
+
                 setTimeout(() => {
+
                     navigate("/dashboard");
+
                 }, 1200);
+
+            } else {
+
+                setApplicationError(
+                    response.data?.message ||
+                    "Unable to submit application."
+                );
+
             }
 
         } catch (err) {
 
-            console.error("Apply job error:", err);
+            console.error(
+                "Apply job error:",
+                err
+            );
 
-            // Unauthorized
+
+            // ---------------------------------------------
+            // INVALID / EXPIRED TOKEN
+            // ---------------------------------------------
+
             if (err.response?.status === 401) {
 
                 localStorage.removeItem("token");
@@ -105,25 +166,93 @@ function JobDetails() {
                 navigate("/login");
 
                 return;
+
             }
+
+
+            // ---------------------------------------------
+            // OTHER BACKEND ERRORS
+            // ---------------------------------------------
 
             setApplicationError(
                 err.response?.data?.message ||
-                "Failed to submit application"
+                "Failed to submit application."
             );
 
         } finally {
+
             setApplying(false);
+
         }
+
     };
 
 
-    // ========================================
+    // =====================================================
+    // FORMAT SALARY
+    // =====================================================
+
+    const formatSalary = (salary) => {
+
+        if (
+            salary === null ||
+            salary === undefined ||
+            salary === ""
+        ) {
+
+            return "Not specified";
+
+        }
+
+        const numericSalary = Number(salary);
+
+        if (isNaN(numericSalary)) {
+
+            return "Not specified";
+
+        }
+
+        return `₹${numericSalary.toLocaleString("en-IN")}`;
+
+    };
+
+
+    // =====================================================
+    // FORMAT DATE
+    // =====================================================
+
+    const formatDate = (date) => {
+
+        if (!date) {
+            return "Not specified";
+        }
+
+        const formattedDate = new Date(date);
+
+        if (isNaN(formattedDate.getTime())) {
+            return "Not specified";
+        }
+
+        return formattedDate.toLocaleDateString(
+            "en-IN",
+            {
+                day: "2-digit",
+                month: "short",
+                year: "numeric"
+            }
+        );
+
+    };
+
+
+    // =====================================================
     // LOADING
-    // ========================================
+    // =====================================================
 
     if (loading) {
+
         return (
+
             <div className="job-details-loading">
 
                 <div className="loader"></div>
@@ -133,16 +262,20 @@ function JobDetails() {
                 </p>
 
             </div>
+
         );
+
     }
 
 
-    // ========================================
+    // =====================================================
     // ERROR
-    // ========================================
+    // =====================================================
 
-    if (error) {
+    if (error || !job) {
+
         return (
+
             <div className="job-details-error">
 
                 <h2>
@@ -150,30 +283,34 @@ function JobDetails() {
                 </h2>
 
                 <p>
-                    {error}
+                    {error || "Job not found."}
                 </p>
 
                 <button
                     onClick={() => navigate("/jobs")}
                 >
-                    Back to Jobs
+                    ← Back to Jobs
                 </button>
 
             </div>
+
         );
+
     }
 
 
-    // ========================================
+    // =====================================================
     // JOB DETAILS PAGE
-    // ========================================
+    // =====================================================
 
     return (
+
         <main className="job-details-page">
 
-            {/* ========================================
+
+            {/* =================================================
                 BACK BUTTON
-            ======================================== */}
+            ================================================= */}
 
             <button
                 className="back-btn"
@@ -183,28 +320,41 @@ function JobDetails() {
             </button>
 
 
-            {/* ========================================
+            {/* =================================================
                 JOB HEADER
-            ======================================== */}
+            ================================================= */}
 
             <section className="job-details-header">
 
                 <div>
 
-                    <span className="job-type">
-                        {job.employment_type}
-                    </span>
+                    {job.employment_type && (
+
+                        <span className="job-type">
+                            {job.employment_type}
+                        </span>
+
+                    )}
+
 
                     <h1>
-                        {job.title}
+                        {job.title || "Untitled Job"}
                     </h1>
 
+
                     <h2>
-                        {job.company_name}
+                        {job.company_name ||
+                            "Company information unavailable"}
                     </h2>
 
+
                     <p className="job-location">
-                        📍 {job.location}
+
+                        📍{" "}
+
+                        {job.location ||
+                            "Location not specified"}
+
                     </p>
 
                 </div>
@@ -212,21 +362,23 @@ function JobDetails() {
             </section>
 
 
-            {/* ========================================
+            {/* =================================================
                 MAIN CONTENT
-            ======================================== */}
+            ================================================= */}
 
             <section className="job-details-content">
 
 
-                {/* ========================================
-                    LEFT SIDE
-                ======================================== */}
+                {/* =================================================
+                    LEFT CONTENT
+                ================================================= */}
 
                 <div className="job-details-main">
 
 
-                    {/* JOB DESCRIPTION */}
+                    {/* =================================================
+                        JOB DESCRIPTION
+                    ================================================= */}
 
                     <div className="details-section">
 
@@ -235,13 +387,16 @@ function JobDetails() {
                         </h2>
 
                         <p>
-                            {job.description}
+                            {job.description ||
+                                "No job description has been provided."}
                         </p>
 
                     </div>
 
 
-                    {/* ELIGIBILITY */}
+                    {/* =================================================
+                        ELIGIBILITY
+                    ================================================= */}
 
                     <div className="details-section">
 
@@ -249,7 +404,11 @@ function JobDetails() {
                             Eligibility Criteria
                         </h2>
 
+
                         <div className="eligibility-grid">
+
+
+                            {/* MINIMUM CGPA */}
 
                             <div>
 
@@ -258,11 +417,19 @@ function JobDetails() {
                                 </span>
 
                                 <strong>
-                                    {job.minimum_cgpa}
+
+                                    {job.minimum_cgpa !== null &&
+                                    job.minimum_cgpa !== undefined &&
+                                    job.minimum_cgpa !== ""
+                                        ? job.minimum_cgpa
+                                        : "Not specified"}
+
                                 </strong>
 
                             </div>
 
+
+                            {/* MAXIMUM BACKLOGS */}
 
                             <div>
 
@@ -271,17 +438,25 @@ function JobDetails() {
                                 </span>
 
                                 <strong>
-                                    {job.maximum_backlogs}
+
+                                    {job.maximum_backlogs !== null &&
+                                    job.maximum_backlogs !== undefined
+                                        ? job.maximum_backlogs
+                                        : "Not specified"}
+
                                 </strong>
 
                             </div>
+
 
                         </div>
 
                     </div>
 
 
-                    {/* COMPANY */}
+                    {/* =================================================
+                        COMPANY INFORMATION
+                    ================================================= */}
 
                     <div className="details-section">
 
@@ -289,9 +464,12 @@ function JobDetails() {
                             Company
                         </h2>
 
+
                         <p>
+
                             {job.company_description ||
                                 "Company information is not available."}
+
                         </p>
 
 
@@ -310,23 +488,28 @@ function JobDetails() {
 
                     </div>
 
+
                 </div>
 
 
-                {/* ========================================
+                {/* =================================================
                     RIGHT SIDEBAR
-                ======================================== */}
+                ================================================= */}
 
                 <aside className="job-details-sidebar">
 
+
                     <div className="apply-card">
+
 
                         <h3>
                             Job Overview
                         </h3>
 
 
-                        {/* SALARY */}
+                        {/* =================================================
+                            SALARY
+                        ================================================= */}
 
                         <div className="overview-item">
 
@@ -335,15 +518,15 @@ function JobDetails() {
                             </span>
 
                             <strong>
-                                ₹
-                                {Number(job.salary)
-                                    .toLocaleString("en-IN")}
+                                {formatSalary(job.salary)}
                             </strong>
 
                         </div>
 
 
-                        {/* LOCATION */}
+                        {/* =================================================
+                            LOCATION
+                        ================================================= */}
 
                         <div className="overview-item">
 
@@ -352,13 +535,18 @@ function JobDetails() {
                             </span>
 
                             <strong>
-                                {job.location}
+
+                                {job.location ||
+                                    "Not specified"}
+
                             </strong>
 
                         </div>
 
 
-                        {/* EMPLOYMENT */}
+                        {/* =================================================
+                            EMPLOYMENT TYPE
+                        ================================================= */}
 
                         <div className="overview-item">
 
@@ -367,13 +555,18 @@ function JobDetails() {
                             </span>
 
                             <strong>
-                                {job.employment_type}
+
+                                {job.employment_type ||
+                                    "Not specified"}
+
                             </strong>
 
                         </div>
 
 
-                        {/* DEADLINE */}
+                        {/* =================================================
+                            APPLICATION DEADLINE
+                        ================================================= */}
 
                         <div className="overview-item">
 
@@ -382,68 +575,79 @@ function JobDetails() {
                             </span>
 
                             <strong>
-                                {new Date(
+                                {formatDate(
                                     job.application_deadline
-                                ).toLocaleDateString("en-IN")}
+                                )}
                             </strong>
 
                         </div>
 
 
-                        {/* ========================================
+                        {/* =================================================
                             SUCCESS MESSAGE
-                        ======================================== */}
+                        ================================================= */}
 
                         {applicationMessage && (
 
-                            <div
-                                className="application-success"
-                            >
+                            <div className="application-success">
+
                                 ✅ {applicationMessage}
+
                             </div>
 
                         )}
 
 
-                        {/* ========================================
+                        {/* =================================================
                             ERROR MESSAGE
-                        ======================================== */}
+                        ================================================= */}
 
                         {applicationError && (
 
-                            <div
-                                className="application-error"
-                            >
+                            <div className="application-error">
+
                                 ❌ {applicationError}
+
                             </div>
 
                         )}
 
 
-                        {/* ========================================
+                        {/* =================================================
                             APPLY BUTTON
-                        ======================================== */}
+                        ================================================= */}
 
                         <button
                             className="apply-details-btn"
                             onClick={handleApply}
-                            disabled={applying}
+                            disabled={
+                                applying ||
+                                !!applicationMessage
+                            }
                         >
 
                             {applying
                                 ? "Submitting..."
-                                : "Apply Now →"}
+                                : applicationMessage
+                                    ? "Application Submitted ✓"
+                                    : "Apply Now →"}
 
                         </button>
 
+
                     </div>
+
 
                 </aside>
 
+
             </section>
 
+
         </main>
+
     );
+
 }
 
 export default JobDetails;
